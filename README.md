@@ -1,7 +1,7 @@
 # Hi There, I'm Sani Hossain! 👋 
 **A passionate Software Engineering Student || Aspiring Python Developer || Tech Enthusiast from Bangladesh 🇧🇩**
 
-📧 Email Me 👉 ✉️ **your-sanyhossen71@gmail.com**
+📧 Email Me 👉 ✉️ **sanyhossen71@gmail.com**
  — For Collaboration / Project / Tech Talk
 
 🔭 **I’m currently working on:** Python programming, small projects & skill development
