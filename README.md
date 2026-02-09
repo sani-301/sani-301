@@ -14,7 +14,7 @@
 
 💬 **Ask me about:** Python, Programming basics, Tech learning resources
 
-📫 **How to reach me:**sanyhossen71@gmail.com
+📫 **How to reach me:** sanyhossen71@gmail.com
 
 😄 **Pronouns:** Sani
 
